@@ -1,0 +1,11 @@
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\bin\Debug\AdvanceUI.exe.config
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\bin\Debug\AdvanceUI.exe
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\bin\Debug\AdvanceUI.pdb
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.csproj.AssemblyReference.cache
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.Properties.Resources.resources
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.csproj.GenerateResource.cache
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.exe
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.pdb
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.FormLogin.resources
+C:\Users\ASUS\source\repos\AdvanceUI\AdvanceUI\obj\Debug\AdvanceUI.FormDashboard.resources
